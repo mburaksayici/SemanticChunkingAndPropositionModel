@@ -1,0 +1,15 @@
+PyPDF2
+asyncio
+matplotlib
+numpy
+openai
+pandas
+pydantic
+qdrant_client
+seaborn
+spacy
+torch
+tqdm
+transformers
+tqdm
+hf_transfer

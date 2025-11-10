@@ -1,0 +1,602 @@
+[
+  {
+    "question": "If those in charge find that the rules aren't met, what do they actually tell the person applying, and what happens to their request?",
+    "source_file": "assets/32007D0697.pdf",
+    "ground_truth_chunk": "Where the control carried out by the national authorities of the applications\nreferred to in paragraph 1 demonstrates that the conditions provided for in Articles 5 and 6 are not\nfulfilled, the applicant shall be informed thereof.",
+    "match_score": 0.8620037807183365
+  },
+  {
+    "question": "So, who gets to give the final thumbs up on those translated documents, and how does that fit into the whole process?",
+    "source_file": "assets/32007D0311.pdf",
+    "ground_truth_chunk": "The\nAssociation Council shall approve these texts.",
+    "match_score": 0.98
+  },
+  {
+    "question": "What needs to change in that specific section to bring everything up to date, and how might that affect what follows?",
+    "source_file": "assets/32006R2013.pdf",
+    "ground_truth_chunk": "Article 155 shall be replaced by the following:\n9.",
+    "match_score": 0.9690721649484536
+  },
+  {
+    "question": "If those fishing boats want to operate in the local waters, what do they need to make sure aligns with the rules set by the governing body?",
+    "source_file": "assets/32006R1562.pdf",
+    "ground_truth_chunk": "Seychelles hereby undertakes to authorise Community vessels to engage in fishing activities in\nits fishing zone in accordance with this Agreement, including the Protocol and Annex thereto.",
+    "match_score": 0.9946808510638298
+  },
+  {
+    "question": "If those substances don't mess with DNA, how do they actually cause problems during cell division without leading to cancer?",
+    "source_file": "assets/32006L0135.pdf",
+    "ground_truth_chunk": "The mechanism of\naneuploidy induction is well understood and consists of inhibition of polymerisation of tubulin, the\nprotein that is essential for the segregation of chromosomes during cell division: it does not involve\nany interaction with DNA.",
+    "match_score": 0.9878048780487805
+  },
+  {
+    "question": "If there's a guideline about pesticide limits for certain crops, how does that affect what they can do with those products after they’ve been processed, especially if the rules change later?",
+    "source_file": "assets/32006L0062.pdf",
+    "ground_truth_chunk": "Having regard to Council Directive 90/642/EEC of 27 November 1990 on the fixing of maximum levels for pesticide residues in and on certain products of plant origin, including fruit and vegetables, and in particular Article 7 thereof.",
+    "match_score": 0.36419753086419754
+  },
+  {
+    "question": "If those officials get their hands on that data, what do they need to do to keep it safe from public eyes?",
+    "source_file": "assets/32006D0770.pdf",
+    "ground_truth_chunk": "The same set of data\nshall be made available to the Regulatory Authorities and to the European Commission upon\nrequest.",
+    "match_score": 0.5131578947368421
+  },
+  {
+    "question": "If someone decides to turn down the barley lot after winning the tender, what are the next steps that the agency might take to handle that situation?",
+    "source_file": "assets/32005R1383.pdf",
+    "ground_truth_chunk": "ANNEX III\nStanding invitation to tender for the export of barley held by the Polish intervention agency\nForm (1)\n(Regulation (EC) No 1383/2005)",
+    "match_score": 0.6360655737704918
+  },
+  {
+    "question": "If there’s an ongoing offer to export barley, who’s actually in charge of managing those bids and what role do they play in determining the price?",
+    "source_file": "assets/32005R1381.pdf",
+    "ground_truth_chunk": "No 1381/2005 of 24 August 2005\nopening a standing invitation to tender for the export of barley held by\nthe French intervention agency\nRecitals:\n,",
+    "match_score": 0.7698744769874477
+  },
+  {
+    "question": "What do you think happens to those intervention barleys if no refunds or taxes are applied to them?",
+    "source_file": "assets/32005R1374.pdf",
+    "ground_truth_chunk": "Intervences mieži bez kompens■cijas vai nodok■a piem■rošanas",
+    "match_score": 0.38095238095238093
+  },
+  {
+    "question": "If someone buys a new catalytic converter, how are they expected to get all the important details about it, and does it matter if it’s on a leaflet or the box?",
+    "source_file": "assets/32005L0030.pdf",
+    "ground_truth_chunk": "this information shall be provided either on a leaflet accompanying the original replacement\ncatalytic converter, or, on the packaging in which the original replacement catalytic converter is\nsold, or, by any other applicable means.’;\n(d)",
+    "match_score": 0.9787234042553191
+  },
+  {
+    "question": "Once this agreement is signed, who takes care of keeping the original document safe and making sure everyone gets a copy?",
+    "source_file": "assets/32005D0844.pdf",
+    "ground_truth_chunk": "Article 17\nAuthentic texts and certified copies\nThe original of this Convention, of which the Arabic, Chinese, English, French, Russian and\nSpanish texts are equally authentic, shall be deposited with the Director General of the International\n\nAtomic Energy Agency who shall send certified copies to States Parties and all other States.",
+    "match_score": 0.9149277688603531
+  },
+  {
+    "question": "How does the level of fishing pressure on certain fleets influence how they prioritize their inspection methods for different types of fishing gear?",
+    "source_file": "assets/32005D0429.pdf",
+    "ground_truth_chunk": "Priorities\nDifferent gear categories shall be subject to different levels of prioritisation, depending on the extent\nto which the fleets are affected by fishing effort limitations.",
+    "match_score": 0.9627507163323782
+  },
+  {
+    "question": "If those countries decide to work together on transport and energy, what other areas do you think they might need to keep in mind to make sure everything runs smoothly?",
+    "source_file": "assets/32005D0398.pdf",
+    "ground_truth_chunk": "Article 6\nTrans-European networks and transport\nThe Contracting Parties shall undertake to pursue their cooperation on trans European transport,\nenergy and telecommunications networks and on transport in general.",
+    "match_score": 0.8670212765957447
+  },
+  {
+    "question": "If someone got an eco-label for their portable computer before the new rules came out, how long can they still show it off even if the rules change?",
+    "source_file": "assets/32005D0343.pdf",
+    "ground_truth_chunk": "Eco-labels awarded before the date of notification of this Decision in respect of products falling\nwithin the product group ‘portable computers’ may continue to be used until 31 March 2006.",
+    "match_score": 0.9947089947089947
+  },
+  {
+    "question": "If someone wants to know where the foot-and-mouth disease control area doesn't apply in that country, what part would they need to look into specifically?",
+    "source_file": "assets/32005D0234.pdf",
+    "ground_truth_chunk": "ZA-1 The whole country except: — the part of the foot-and-mouth disease control area situated in the veterinary regions of Mpumalan",
+    "match_score": 0.38461538461538464
+  },
+  {
+    "question": "So, if those countries have to report their export license requests weekly, when do they actually have to send that info in?",
+    "source_file": "assets/32004R0596.pdf",
+    "ground_truth_chunk": "Member States shall communicate to the Commission, each Friday from 13.00 hours, by fax,\nthe number of ex post export licences applied for or the absence of such applications, during the\ncurrent week.",
+    "match_score": 0.99
+  },
+  {
+    "question": "If those people in charge are trying to make better decisions about how flights are managed, what specific situations do they need to focus on to ensure everything runs smoothly?",
+    "source_file": "assets/32004R0551.pdf",
+    "ground_truth_chunk": "The implementing rules shall support operational decisions by air navigation service providers,\nairport operators and airspace users and shall cover the following areas:\n(a) flight planning;\n(b) use of available airspace capacity during all phases of flight, including slot assignment; and\n(c) use of routings by general air traffic, including\n- the creation of a single publication for route and traffic orientation,\n- options for diversion of general air traffic from congested areas, and\n- priority rules regarding access to airspace for general air traffic, particularly during periods of\ncongestion and crisis.",
+    "match_score": 0.7980582524271844
+  },
+  {
+    "question": "If someone is trying to figure out who actually benefits from this compensation scheme, what kind of groups or individuals need to be involved in the marketing efforts for it to apply?",
+    "source_file": "assets/32003R2328.pdf",
+    "ground_truth_chunk": "Recipients\nThe recipients of the compensation shall be the producers, the owners or operators of vessels\nregistered in the ports of the regions referred to in Article 1 and operating therein or associations of\nsuch operators, and the operators in the processing and marketing sector or associations of such\noperators, who incur the additional costs in marketing the products concerned as a result of the\nremoteness of those regions.",
+    "match_score": 0.977725674091442
+  },
+  {
+    "question": "So, if that security amount gets adjusted, what exactly triggers a change based on those two invitations, especially if the next one offers a better refund?",
+    "source_file": "assets/32003R1290.pdf",
+    "ground_truth_chunk": "In the case referred to under (b) of the first subparagraph, the releasable part of the security shall\nbe reduced, as applicable, by:\n(a) the difference between the maximum amount of the export refund fixed for the partial invitation\nconcerned and the maximum amount of the export refund fixed for the following partial invitation,\nwhen the latter amount is higher than the former;\n(b) the difference between the minimum amount of the export levy fixed for the partial invitation\nconcerned and the minimum amount of the export levy fixed for the following partial invitation, when\nthe latter amount is lower than the former.",
+    "match_score": 0.6694915254237288
+  },
+  {
+    "question": "So, how do they decide who gets what from those quotas, especially when it comes to the different types of importers?",
+    "source_file": "assets/32003R0538.pdf",
+    "ground_truth_chunk": "The portions of each quantitative quota set aside for traditional importers and non-traditional\nimporters are set out in Annex II to this Regulation.",
+    "match_score": 0.9932885906040269
+  },
+  {
+    "question": "If someone wants to label their product as organic, what do they need to prove about the person who handled it before it got to them?",
+    "source_file": "assets/32003R0223.pdf",
+    "ground_truth_chunk": "For the purpose of this Regulation, the definitions laid down in Article 4 of Regulation (EEC) No\n2092/91 shall apply.",
+    "match_score": 0.5724137931034483
+  },
+  {
+    "question": "If a rail company only runs trains in a factory and never outside of it, do they still have to follow these rules about reporting, or can they skip it?",
+    "source_file": "assets/32003R0091.pdf",
+    "ground_truth_chunk": "Member States may exclude from the scope of this Regulation:\n(a) railway undertakings which operate entirely or mainly within industrial and similar installations,\nincluding harbours;\n(b) railway undertakings which mainly provide local tourist services, such as preserved historical\nsteam railways.",
+    "match_score": 0.9865771812080537
+  },
+  {
+    "question": "So, what kind of vehicles are we talking about here, and are there any specific weight limits that come into play for those mentioned in the rules?",
+    "source_file": "assets/32003L0102.pdf",
+    "ground_truth_chunk": "For the purpose of this Directive, vehicle\nmeans any motor vehicle as defined in Article 2 of and Annex II to Directive 70/156/EEC of category\nM1 of a maximum mass not exceeding 2,5 tonnes and to N1 vehicles derived from M1, of a\nmaximum mass not exceeding 2,5 tonnes.",
+    "match_score": 0.8907563025210085
+  },
+  {
+    "question": "So, if there’s a disagreement about how long it should take to deliver those LNG tankers, what does that suggest about the timing of Spain's request for an extension compared to when they signed the contracts?",
+    "source_file": "assets/32003D0691.pdf",
+    "ground_truth_chunk": "France contests a statement in the\ninitiation of the proceeding that the normal period from contract to delivery for LNG tankers is 36\nmonths, and provides figures from Japanese and Korean yards showing that this time is often\nbetween 35 and 60 months.",
+    "match_score": 0.9880952380952381
+  },
+  {
+    "question": "If some Brazil nuts didn’t meet the initial standards but were shipped out before a certain date, what do those importers need to prove to still get them in?",
+    "source_file": "assets/32003D0493.pdf",
+    "ground_truth_chunk": "2.   By way of derogation from paragraph 1, Member States shall authorise the import of\nconsignments of Brazil nuts not complying with paragraph 1(a) and (b), which left Brazil before 5\nJuly 2003, provided that the operator can demonstrate by sampling and analysis, in accordance\nwith the provisions of Directive 98/53/EC, that the consignments comply with the provisions of\nRegulation (EC)",
+    "match_score": 0.8321167883211679
+  },
+  {
+    "question": "So, what do you think happens to a bid if it’s not submitted by someone who meets those specific requirements?",
+    "source_file": "assets/32002R1834.pdf",
+    "ground_truth_chunk": "A tender shall be valid only if presented by or on behalf of a natural or legal person who, for the\n12 months prior to the entry into force of this Regulation, has been engaged in the processing of\nproducts containing beef and who is entered in a national VAT register.",
+    "match_score": 0.5444743935309974
+  },
+  {
+    "question": "So what happens if there's a situation where those crisis activities are usually funded by one set of rules but also need to fit into this new approach—can they get money from both sides or not?",
+    "source_file": "assets/32001R0381.pdf",
+    "ground_truth_chunk": "By derogation from paragraph 2, the activities covered by the ECHO Regulation, and eligible for\nfunding thereunder, may not be funded under this Regulation.",
+    "match_score": 0.9935897435897436
+  },
+  {
+    "question": "So, under what circumstances can countries decide to add vitamins and minerals to those specific products without running into any issues?",
+    "source_file": "assets/32001L0112.pdf",
+    "ground_truth_chunk": "This Directive shall apply to the products defined in Annex I.\nMember States may, subject to Directive 90/496/EEC, authorise the addition of vitamins and\nminerals to the products defined in part I of Annex I hereto.",
+    "match_score": 0.8228882833787466
+  },
+  {
+    "question": "What happens if the plans in the Annex don’t align with what the Commission is supposed to do?",
+    "source_file": "assets/32001D0903.pdf",
+    "ground_truth_chunk": "Implementation at Community level\nThe Commission shall ensure the implementation of the Community actions covered by this\nDecision in conformity with the Annex.",
+    "match_score": 0.8741258741258742
+  },
+  {
+    "question": "Given that some areas have unique challenges due to their location and situation, how does that affect the way help can be provided when a major emergency hits?",
+    "source_file": "assets/32001D0792.pdf",
+    "ground_truth_chunk": "(10) The isolated and outermost regions and some other areas of the Community often have\nspecial characteristics and needs owing to their geography, terrain and social and economic\ncircumstances.",
+    "match_score": 0.9766233766233766
+  },
+  {
+    "question": "If the Netherlands is trying to get the green light for some new rules that clash with existing guidelines, what kind of response do they need to expect from other countries involved?",
+    "source_file": "assets/32001D0599.pdf",
+    "ground_truth_chunk": "The notification submitted by the Netherlands authorities on 25 January 2001 intends to obtain approval to introduce national provisions incompatible with Directive 94.",
+    "match_score": 0.375
+  },
+  {
+    "question": "So, when this new decision kicks in, what happens to the older plans and systems that were put in place to manage pollution from harmful substances?",
+    "source_file": "assets/32000D2850.pdf",
+    "ground_truth_chunk": "The provisions of this Decision take over, in particular, the action programme set up through\nCouncil Resolution of 26 June 1978 and the Community information system established through\nCouncil Decision 86/85/EEC of 6 March 1986 establishing a Community information system for the\ncontrol and reduction of pollution caused by the spillage of hydrocarbons and other harmful\nsubstances at sea or in major inland waters(9).",
+    "match_score": 0.986857825567503
+  },
+  {
+    "question": "If someone needed to handle finances related to the French agency, what specific account details would they have to look out for?",
+    "source_file": "assets/32000D0030.pdf",
+    "ground_truth_chunk": "Bank account: 30081 75000-00001005585-39, RGFIN Paris siège",
+    "match_score": 0.30303030303030304
+  },
+  {
+    "question": "How much time do those involved actually have to weigh in after they get that initial notice, and when does that countdown begin?",
+    "source_file": "assets/31999R2157.pdf",
+    "ground_truth_chunk": "This time limit shall be no less than 30 working days and shall start to run from\nreceipt of the notification referred to in paragraph 1.\n3.",
+    "match_score": 0.9819494584837545
+  },
+  {
+    "question": "If those flights are happening, what specific conditions have to be met about where the planes can come from and where they can land?",
+    "source_file": "assets/31999R2151.pdf",
+    "ground_truth_chunk": "Notwithstanding Articles 1 and 2, the competent authorities listed in Annex I may authorise\nindividual or series flights with civil aircraft as defined in Article 1(c) between the territories of the\nCommunity and the FRY, on the condition that:\n(a) the aircraft used for these flights:\n- are not registered in the FRY and are operated by Montenegro Airlines or by a carrier which is not\na Yugoslav carrier as defined in Article 1(a); or\n- are registered in the FRY and listed in Annex II, either as aircraft used by the government of\nMontenegro or the relevant bodies designated by the Special Representative of the UN\nSecretary-General for the Province of Kosovo, for non-commercial purposes, or as aircraft used by\n\nMontenegro Airlines for commercial purposes;\nand\n(b) the point of departure of flights, intermediate points and points of final destination in the FRY are\nlocated only in the Republic of Montenegro or the Province of Kosovo.",
+    "match_score": 0.9648458626284478
+  },
+  {
+    "question": "If a group is trying to get funding to support consumer interests across Europe, what do they need to prove about their relationship with national organizations before they can even be considered?",
+    "source_file": "assets/31999D0283.pdf",
+    "ground_truth_chunk": "The financial support referred to in Article 2(b) may be granted to European consumer\norganisations which:\n- are non-governmental, non-profit-making organisations whose main objectives are to promote and\nprotect the interests and health of consumers, and\n- have been mandated to represent the interests of consumers at European level by national\norganisations of at least half the Member States of the Community that are representative, in\naccordance with national rules or practice, of consumers and are active at national or regional level.",
+    "match_score": 0.988929889298893
+  },
+  {
+    "question": "If a transport service is set up only for certain travelers based on their background, what kind of passengers need to be included to meet that rule, and how does this relate to who isn’t allowed on board?",
+    "source_file": "assets/31999D0102.pdf",
+    "ground_truth_chunk": "(9) A service can be called a special regular service under Article 2(1.2) of Regulation (EEC) No\n684/92 if it carries a specified category of passengers to the exclusion of other passengers, and the\nfact that passengers are non-European is sufficient to constitute a specified category of\npassengers.",
+    "match_score": 0.9832775919732442
+  },
+  {
+    "question": "How do they expect those countries to shape their energy strategies based on their unique environmental challenges?",
+    "source_file": "assets/31999D0023.pdf",
+    "ground_truth_chunk": "encouraging and helping third countries to plan and implement national energy supply and use policies in keeping with each different environmental situation.",
+    "match_score": 0.41194029850746267
+  },
+  {
+    "question": "So, what might change about the money allocated for renewable energy and efficiency projects if a new budget plan gets approved?",
+    "source_file": "assets/31999D0021.pdf",
+    "ground_truth_chunk": "whereas, once the next financial perspective is drawn up, the funding of actions carried out in the priority areas of promotion of renewables and energy efficiency could be reviewed;",
+    "match_score": 0.4035608308605341
+  },
+  {
+    "question": "If someone is processing forequarter beef, how does the type of product affect the amount they need to set aside as security?",
+    "source_file": "assets/31998R2144.pdf",
+    "ground_truth_chunk": "The security provided for in Article 4(1) of Regulation (EEC) No 2182/77 shall be:\n- ECU 1 300 for bone-in forequarters processed into A products,\n- ECU 1 150 for bone-in forequarters processed into B products or a mixture of A and B products,\n- ECU 1 600 for bone-in hindquarters processed into A products,\n- ECU 1 450 for bone-in hindquarters processed into B products or a mixture of A and B products,\n- ECU 1 600 for deboned beef processed into A products,\n- ECU 1 750 for deboned beef processed into B products or a mixture of A and B products.",
+    "match_score": 0.6085858585858586
+  },
+  {
+    "question": "After the deadline for those applications, how quickly do countries have to share who got approved and what they brought in?",
+    "source_file": "assets/31998R1143.pdf",
+    "ground_truth_chunk": "After verification of the documents presented, Member States shall forward to the Commission, by\nthe seventh working day following the end of the period for the submission of applications at the\nlatest, the list of importers who meet the acceptance conditions, showing in particular their names\nand addresses and the number of eligible animals imported during the period referred to in Article\n\n2(2).",
+    "match_score": 0.925531914893617
+  },
+  {
+    "question": "So what happens if the Council doesn’t make a move within three months after the proposals are put on the table?",
+    "source_file": "assets/31998R0448.pdf",
+    "ground_truth_chunk": "If, upon expiry of a period of three months the Council has not acted, the proposed measures shall\nbe adopted by the Commission.",
+    "match_score": 0.9921875
+  },
+  {
+    "question": "If those new rules are put in place, how long can they actually stick around before they need to be reassessed or possibly renewed?",
+    "source_file": "assets/31998R0012.pdf",
+    "ground_truth_chunk": "The measures introduced in accordance with this Article shall remain in force for a period not\nexceeding six months, renewable once for the same period.",
+    "match_score": 0.993421052631579
+  },
+  {
+    "question": "If the necessary size measurements for some boats are missing, how does that affect the Commission's confidence in a country's progress towards its fishing goals?",
+    "source_file": "assets/31998D0131.pdf",
+    "ground_truth_chunk": "the Commission will therefore have to assess whether the fishing effort reductions applied to vessels for which the required GT values are available have been sufficient to be almost certain that a Member State has reached its MAGP IV objectives;",
+    "match_score": 0.33753148614609574
+  },
+  {
+    "question": "So what’s the deadline for those countries to send in their application details to that governing body, just in case they want to keep everything in line?",
+    "source_file": "assets/31997R1006.pdf",
+    "ground_truth_chunk": "Member States shall forward to the Commission by 24 June 1997 a list of applicants and\n\nquantities applied for under each of the two categories together with the approval numbers of the\nprocessing establishments concerned.",
+    "match_score": 0.9887133182844243
+  },
+  {
+    "question": "So, who actually decides who evaluates the program's success, and what happens if that evaluation shows things aren’t going as planned?",
+    "source_file": "assets/31997R0832.pdf",
+    "ground_truth_chunk": "During the final year of a programme, an external evaluation of the planned and approved\nmeasures shall be carried out by an independent body selected by the Member State with the\napproval of the Commission.",
+    "match_score": 0.9903381642512077
+  },
+  {
+    "question": "If certain substances are removed from the duty-free list, how might that change the way businesses handle those specific chemicals in their operations?",
+    "source_file": "assets/31997R0467.pdf",
+    "ground_truth_chunk": "From 1 April 1997 the products listed in Annex IV together with the salts, esters and hydrates of\nsuch products shall no longer benefit from duty-free treatment.",
+    "match_score": 0.5589519650655022
+  },
+  {
+    "question": "If those groups working on the project don’t keep track of their spending properly, what kind of oversight issues might come up later with the checks from both the Community and the national inspectors?",
+    "source_file": "assets/31997D0867.pdf",
+    "ground_truth_chunk": "France shall guarantee that all public and private bodies involved in the management and\nimplementation of all operations part-financed by the Community will keep suitable accounting\nrecords of all transactions in order to facilitate the verification of expenditure by the Community and\nthe national inspection authorities.",
+    "match_score": 0.9907120743034056
+  },
+  {
+    "question": "Given that the investigation took longer than usual due to the complicated nature of the situation, what factors contributed to its extended duration beyond the typical timeline?",
+    "source_file": "assets/31997D0251.pdf",
+    "ground_truth_chunk": "The investigation has exceeded the normal time period because of the complexity of the\naspects regarding injury and the likelihood of recurrence of injury which was mainly owing to the\nlarge number and the degree of diversity of the different types within the product concerned.",
+    "match_score": 0.9928057553956835
+  },
+  {
+    "question": "How many people are involved in the checks after goods clear customs, considering that there’s a total staff count for the entire customs department?",
+    "source_file": "assets/31997D0245.pdf",
+    "ground_truth_chunk": "The total number of staff (expressed as persons per year) at all levels of the organization.",
+    "match_score": 0.7022900763358778
+  },
+  {
+    "question": "Once that three-year window closes, what kind of support can't they offer anymore, even if they wanted to?",
+    "source_file": "assets/31997D0124.pdf",
+    "ground_truth_chunk": "The application of Article 5 was limited in\ntime because the aim it should facilitate, namely the modernization of existing steel plants, would\nnot take more than a certain period of time.",
+    "match_score": 0.9893617021276596
+  },
+  {
+    "question": "So what happens if the committee just stays silent or doesn’t agree with a plan—who steps in to keep things moving?",
+    "source_file": "assets/31996R1628.pdf",
+    "ground_truth_chunk": "(b) If the measures are not in accordance with the opinion of the Committee, or if no opinion is\ndelivered, the Commission shall, without delay, submit to the Council a proposal relating to the\nmeasures to be taken.",
+    "match_score": 0.9812206572769953
+  },
+  {
+    "question": "So, which countries are still waiting to pick their representative for that genetic thing?",
+    "source_file": "assets/31996R1492.pdf",
+    "ground_truth_chunk": "These countries have not yet nominated a DNA.\n(1) Focal point only.",
+    "match_score": 0.8035714285714286
+  },
+  {
+    "question": "If there’s a risk of harm to specific products and Spain raises a concern, what steps do they take to address it while considering past decisions?",
+    "source_file": "assets/31996R0527.pdf",
+    "ground_truth_chunk": "In the case of threat of injury, certified in particular by information forwarded to the Commission, for\ncertain sensitive or ultrasensitive products, the Commission shall propose to the Council, at the\nrequest of the Spanish authorities, any appropriate measure particular regard being paid to the\nobjectives of Decision 91/314/EEC.",
+    "match_score": 0.990990990990991
+  },
+  {
+    "question": "What’s the timeline for when those countries have to actually start following the new rules after they've been set?",
+    "source_file": "assets/31996L0057.pdf",
+    "ground_truth_chunk": "Member States shall apply these provisions on the expiry of a period of three years counting from\nthe date of adoption of this Directive.",
+    "match_score": 0.9927007299270073
+  },
+  {
+    "question": "So, after the last payment is made, how long does that agency have to keep all the financial documents available for review?",
+    "source_file": "assets/31996D0492.pdf",
+    "ground_truth_chunk": "For three years following the last payment relating to the assistance the authority responsible\nfor implementation shall keep available to the Commission all documentary evidence of expenditure\n\nincurred.\n12.",
+    "match_score": 0.9781021897810219
+  },
+  {
+    "question": "How do those in charge plan to involve the environmental folks when rolling out that programming document?",
+    "source_file": "assets/31996D0116.pdf",
+    "ground_truth_chunk": "The assistance from the Structural Funds and the FIFG granted to the single programming\ndocument amounts to a maximum of ECU 252 million.",
+    "match_score": 0.5019305019305019
+  },
+  {
+    "question": "If the actual prices or quantities are slightly higher than what was documented, does that automatically mean the products can’t be imported freely?",
+    "source_file": "assets/31995R3054.pdf",
+    "ground_truth_chunk": "A finding that the unit price at which the transaction is effected exceeds that indicated in the\nimport document by less than 5 % or that the total value or quantity of the products presented for\n\nimport exceeds the value or quantity given in the import document by less than 5 % shall not\npreclude the release for free circulation of the products in question.",
+    "match_score": 0.9902642559109874
+  },
+  {
+    "question": "So, while they’re working things out over the next few years, what kind of exceptions might the agency allow if the local data systems can’t keep up with the changes?",
+    "source_file": "assets/31995L0057.pdf",
+    "ground_truth_chunk": "During the transition period, the Commission may, in accordance with the procedure laid down in\nArticle 12, accept derogations from the provisions of this Directive, in so far as the national\nstatistical systems require adaptations in the field of tourism.",
+    "match_score": 0.9921875
+  },
+  {
+    "question": "How do they plan to help businesses and projects in the industry connect with each other across borders, especially when it comes to improving their shared practices?",
+    "source_file": "assets/31995D0564.pdf",
+    "ground_truth_chunk": "This aim will take account of the transnational dimension through supporting the development of\nbusinesses and projects (new programmes or enhancement of the audiovisual heritage) as well as\nof common entrepreneurial practices;\n2. to encourage cooperation and exchange of know-how by networking between partners involved\nin training: training institutions, the professional sector and businesses and by developing teacher\ntraining.",
+    "match_score": 0.5775075987841946
+  },
+  {
+    "question": "So, if the Commission gives a heads-up about something, how quickly do those officials need to get the import approvals sorted out?",
+    "source_file": "assets/31994R3168.pdf",
+    "ground_truth_chunk": "The competent authorities of the Member States shall issue import authorizations within five\nworking days of notification of the Commission decision or with the time limit set by the\nCommission.",
+    "match_score": 0.9896907216494846
+  },
+  {
+    "question": "What kind of deadline do they need to establish to make sure that the quota distribution actually works out?",
+    "source_file": "assets/31994R2459.pdf",
+    "ground_truth_chunk": "Whereas for the purpose of quota allocation, a time limit must be set for...",
+    "match_score": 0.4370860927152318
+  },
+  {
+    "question": "How does the choice of a specific country’s prices impact the overall assessment of import values, especially when considering adjustments for local market conditions?",
+    "source_file": "assets/31994R0486.pdf",
+    "ground_truth_chunk": "Therefore, normal value was established in accordance with Article 2 (5) (a) (i) of the basic\nRegulation on the basis of the prices of fluorspar sold by a South African producer on its domestic\nmarket, for the reasons explained in recitals 14 and 15 of the provisional duty Regulation.",
+    "match_score": 0.9929824561403509
+  },
+  {
+    "question": "So what’s the next step if that committee doesn’t agree or just stays silent on the proposed actions?",
+    "source_file": "assets/31994L0036.pdf",
+    "ground_truth_chunk": "(b) If the measures envisaged are not in accordance with the opinion of the Committee, or if no\nopinion is delivered, the Commission shall without delay submit to the Council a proposal relating to\nthe measures to be taken.",
+    "match_score": 0.9819004524886877
+  },
+  {
+    "question": "If there are layoffs, what specific details do those running the show need to provide about the timing and financial impact?",
+    "source_file": "assets/31994D0261.pdf",
+    "ground_truth_chunk": "the number and timing of job losses, the total costs, a breakdown of how the costs are being financed;",
+    "match_score": 0.4174757281553398
+  },
+  {
+    "question": "If the company has to close some production lines, how long can they hold off on expanding their output unless there's a boost in efficiency?",
+    "source_file": "assets/31994D0257.pdf",
+    "ground_truth_chunk": "The beneficiary company shall not increase its remaining capacity for crude steel and hot-rolled\nfinished products under the restructuring plan, other than resulting from productivity improvements,\nfor a period of at least five year starting from the date of the last capacity closure under the plan or\nthe date of the last payment of aid, in respect of investments under the plan, whichever is the later.\n6.",
+    "match_score": 0.988929889298893
+  },
+  {
+    "question": "What kind of unexpected effects might arise with other species if those modified organisms are let loose?",
+    "source_file": "assets/31994D0211.pdf",
+    "ground_truth_chunk": "Other potentially significant interactions with other organisms in the environment\n4. Is post-release selection for the GMO likely to occur?",
+    "match_score": 0.7288888888888889
+  },
+  {
+    "question": "If a shipping company wants to use a crucial port but gets turned away, what do they need to prove in order to challenge that decision?",
+    "source_file": "assets/31994D0119.pdf",
+    "ground_truth_chunk": "Consequently, an undertaking that owns or manages an essential port facility from which it provides\na maritime transport service may not, without objective justification, refuse to grant a shipowner\nwishing to operate on the same maritime route access to that facility without infringing Article 86.",
+    "match_score": 0.6355785837651122
+  },
+  {
+    "question": "So, what could lead to the agency pulling the plug on their approval for that shutdown plan if the involved companies aren't sticking to the rules?",
+    "source_file": "assets/31994D0006.pdf",
+    "ground_truth_chunk": "The Commission may withdraw the authorization granted for a capacity closure programme if it\nfinds that the party opting for closure and the other parties to the financial arrangements have failed\nto comply with this Decision.",
+    "match_score": 0.9911504424778761
+  },
+  {
+    "question": "If a business stops operating, how does that timing impact what they need to report about their activities?",
+    "source_file": "assets/31993R2186.pdf",
+    "ground_truth_chunk": "date of final cessation of activities of the enterprise;",
+    "match_score": 0.35714285714285715
+  },
+  {
+    "question": "So, during those few years, how does the support for each country get figured out, especially when they’re all working on making their data more comparable?",
+    "source_file": "assets/31993R0959.pdf",
+    "ground_truth_chunk": "The Community shall grant to the Member States each year during the period 1993 to 1995 a\ncontribution to the expenditure incurred in the work undertaken to improve the methodological\nbases and the comparability of the data mentioned in Articles 2 and 6; the amount deemed\nnecessary for this contribution shall be ECU 1 million per year.",
+    "match_score": 0.8527918781725888
+  },
+  {
+    "question": "If a country decides to strengthen consumer rights beyond what's laid out in this rule, what does that mean for the overall protections consumers can expect?",
+    "source_file": "assets/31993L0013.pdf",
+    "ground_truth_chunk": "Member States should have the option, with due regard for the Treaty, to afford consumers a higher level of protection through national provisions that are more stringent than those of this Directive.",
+    "match_score": 0.422680412371134
+  },
+  {
+    "question": "If there's a disagreement about how the money is being used, what kind of time frame do those in charge have to explain their side before things get sorted out?",
+    "source_file": "assets/31993D0674.pdf",
+    "ground_truth_chunk": "In cases of dispute the\nCommission shall examine the case within the partnership framework, asking Portugal or the other\nauthorities designated by Portugal for implementation of the measure to submit their comments\nwithin two months.",
+    "match_score": 0.9871244635193133
+  },
+  {
+    "question": "What’s the deal with those numbers on the certificates, and why do they need to be unique according to the agency?",
+    "source_file": "assets/31993D0422.pdf",
+    "ground_truth_chunk": "Each certificate must bear an individual number so as to clearly identify each individual certificate.",
+    "match_score": 0.8360655737704918
+  },
+  {
+    "question": "What has to happen with each batch of vaccines before they're allowed to be handed out, especially in terms of safety and effectiveness?",
+    "source_file": "assets/31993D0342.pdf",
+    "ground_truth_chunk": "C. Before distribution is allowed, each batch of vaccines has to be tested on innocuity, in particular\nregarding attenuation or inactivation and absence of undesired contaminating agents, and on\nefficacy on behalf of the competent authorities.",
+    "match_score": 0.9855072463768116
+  },
+  {
+    "question": "If someone buys a tractor from a dealer that isn't officially recognized, what issues might they face with their warranty, especially considering what was communicated to those dealers?",
+    "source_file": "assets/31993D0046.pdf",
+    "ground_truth_chunk": "In a letter dated 15 May 1981, addressed to all agricultural\ntractor main dealers and open-territory retail dealers, for example, it was stated 'a warranty issued\nby Ford Motor Company Limited is only available on tractors purchased through an authorized Ford\nTractor Dealer.",
+    "match_score": 0.9872958257713249
+  },
+  {
+    "question": "If there’s a high chance of wildfires, how does the group decide what kind of help they should offer to tackle the underlying issues and set up better prevention methods?",
+    "source_file": "assets/31992R2158.pdf",
+    "ground_truth_chunk": "Whereas, especially in areas of high fire risk, the Community must contribute to the implementation of integrated forest fire protection plans, comprising measures to eliminate causes and to institute or improve systems of prevention and monitoring;",
+    "match_score": 0.3816793893129771
+  },
+  {
+    "question": "If that group behind the complaint makes up such a large portion of the total production, how might their influence affect the situation with the Japanese manufacturers selling in the Community?",
+    "source_file": "assets/31992R1994.pdf",
+    "ground_truth_chunk": "The companies lodging the complaint account for approximately 80 % of the total Community output of TRB cups.",
+    "match_score": 0.4302788844621514
+  },
+  {
+    "question": "So, if someone is trying to avoid extra charges on imports that don’t need a license, what’s the form they need to fill out, and where can they find it?",
+    "source_file": "assets/31992R1696.pdf",
+    "ground_truth_chunk": "The exemption certificate shall be drawn up on the import licence form set out in the Annex to\nRegulation (EEC) No 3719/88.",
+    "match_score": 0.991869918699187
+  },
+  {
+    "question": "If they're trying to cut down the size of the fishing fleet and renew certain types of boats, what do you think happens to the existing vessels that don't meet those new standards?",
+    "source_file": "assets/31992D0367.pdf",
+    "ground_truth_chunk": "The aims of the programme are:\n(a) to reduce the overall level of the operational fishing fleet to 592 662 GRT and 1 720 881 kW, in\naccordance with point II.2;\n(b) to restructure all categories of vessel in the fishing fleet by the renewal of some 3 % of vessels\nmeasuring between five and nine or 12 metres in length between perpendiculars and by the\nrenewal of approximately 4 % of the vessels measuring over nine or 12 metres in length between\nperpendiculars;\n(c) to stabilize the tuna freezer fleet at 67 918 GRT and 138 133 kW, on the understanding that, if\nthe fished capacity of the tuna purse seiners is expanded beyond the objectives and limits laid\ndown in the programme for this category, this shall not affect the achievement of the overall\nobjectives of the programme and provided that such expansion does not call for any Community\nfinancial assistance towards the utilization of the fishing capacities concerned.",
+    "match_score": 0.6364290856731462
+  },
+  {
+    "question": "If something were to happen to a fishing vessel, how does that affect the plan for making sure the fleet meets its goals?",
+    "source_file": "assets/31992D0361.pdf",
+    "ground_truth_chunk": "With regard to the cutter fleet: restructuring of the cutter fleet by renewal of those active vessels lost by accident at sea, sinking or otherwise that will contribute to the achievement of the objectives for that part of the fleet.",
+    "match_score": 0.478844169246646
+  },
+  {
+    "question": "If you look at the output from different areas, how do those numbers compare when it comes to how much they can produce per hectare?",
+    "source_file": "assets/31989R0499.pdf",
+    "ground_truth_chunk": "Yield (hectolitres per hectare) //",
+    "match_score": 0.6415094339622641
+  },
+  {
+    "question": "So, thinking about those older waste-burning facilities, what are they really required to do by the end of this year, especially when it comes to handling the gases they produce?",
+    "source_file": "assets/31989L0429.pdf",
+    "ground_truth_chunk": "By 1 December 1995, other existing municipal waste-incineration plants must comply with the\nfollowing combustion conditions: the gases resulting from the combustion of the waste must be\nraised, after the last injection of combustion air and even under the most unfavourable conditions,\nto a temperature of at least 850 Â°C, in the presence of at least 6 % oxygen, for a sufficient period\nof time to be determined by the competent authorities.",
+    "match_score": 0.9898074745186863
+  },
+  {
+    "question": "What needs to be thought about regarding whether those countries might actually boost their output for the Community market?",
+    "source_file": "assets/31989D0377.pdf",
+    "ground_truth_chunk": "As to the likelihood that the existing spare capacities will be used to increase exports to the\nCommunity, two factors should be considered.",
+    "match_score": 0.9928571428571429
+  },
+  {
+    "question": "If they decide to impose or bring back limits on money flow while the funds are being given out, how does that change the way they look at the deal?",
+    "source_file": "assets/31988R1969.pdf",
+    "ground_truth_chunk": "In cases where restrictions on capital movements are introduced or re-introduced pursuant to\nArticle 109 of the Treaty during the term of the financial assistance, its conditions and arrangements\nshall be re-examined pursuant to Article 108 of the Treaty.",
+    "match_score": 0.9921568627450981
+  },
+  {
+    "question": "If the cereal production goes beyond the set limit, what kind of financial impact should producers expect, and how does that relate to the market rules already laid out?",
+    "source_file": "assets/31988R1432.pdf",
+    "ground_truth_chunk": "Whereas Article 4 of Regulation (EEC) No 2727/75 provides for the introduction of a co-responsibility system applicable to cereals produced in the Community and placed on the market; whereas Article 4b thereof provides for the introduction of an additional co-responsibility levy where cereal production exceeds the maximum guaranteed quantity;",
+    "match_score": 0.3488843813387424
+  },
+  {
+    "question": "What kind of details do they need to share about the risks that could affect people and the environment if something goes wrong?",
+    "source_file": "assets/31988L0610.pdf",
+    "ground_truth_chunk": "(f)General information relating to the nature of the major-accident hazards, including their potential\neffects on the population and the environment.",
+    "match_score": 0.9830508474576272
+  },
+  {
+    "question": "If a country has given special privileges to certain businesses, what do they need to do to change that situation, and how quickly do they have to act?",
+    "source_file": "assets/31988L0301.pdf",
+    "ground_truth_chunk": "Member States which have granted special or exclusive rights within the meaning of Article 1 to\nundertakings shall ensure that those rights are withdrawn.",
+    "match_score": 0.9935064935064936
+  },
+  {
+    "question": "What has to happen to make sure those sampling methods listed in the attachments are actually followed by the countries involved?",
+    "source_file": "assets/31987L0524.pdf",
+    "ground_truth_chunk": "Whereas the measures provided for in this Directive are in accordance with the opinion of the\nStanding Committee for Foodstuffs,\nMain Body:\nMember States shall take all measures necessary to ensure that the taking of samples as referred\nto in the Annex is carried out in accordance with the methods described therein.",
+    "match_score": 0.7004048582995951
+  },
+  {
+    "question": "If those admission rules change, how might that impact how people can showcase their dental products at different events?",
+    "source_file": "assets/31987D0509.pdf",
+    "ground_truth_chunk": "The details of the procedure are laid down in an arbitration code.",
+    "match_score": 0.5076923076923077
+  },
+  {
+    "question": "If a sparkling wine label mentions a specific variety or brand, what does that mean they have to do with the traditional terms on the label?",
+    "source_file": "assets/31986R2707.pdf",
+    "ground_truth_chunk": "The specific traditional terms referred to in the second indent of Article 5 (2) (c) of Regulation (EEC) No 3309/85 which may be used as a sales description for a quality sparkling wine psr shall be: (a) for France: - 'appellation d'origine contrôlée', - 'appellation contrôlée'. However, where the name of a holding or vine variety or a brand name appears on the labelling bearing the term 'appellation contrôlée', the name of the specified region shall be repeated between the words 'appellation' and 'contrôlée', all these words being in characters of the same type, size and colour.",
+    "match_score": 0.45
+  },
+  {
+    "question": "If that support clearly helped one company, what kind of impact could it have had on the overall competition among countries in the market?",
+    "source_file": "assets/31986D0366.pdf",
+    "ground_truth_chunk": "In view of the above, the aid in question, which undoubtedly favoured the firm concerned, has\naffected trade between Member States and threatened to distort competition in the common market\nwithin the meaning of Article 92 (1) of the Treaty.",
+    "match_score": 0.991701244813278
+  },
+  {
+    "question": "Given that the Commission hasn't received any new info about harm to the local industry, what do they think is the main cause of the damage from those specific imports, especially when you consider everything else?",
+    "source_file": "assets/31984R2089.pdf",
+    "ground_truth_chunk": "In the Commission's view, the facts as finally determined show that the injury being caused\nby dumped imports of single-row deep-groove radial ball bearings with greatest external diameter\nnot more than 30 mm originating in Japan and Singapore, taken in isolation from that caused by\nother factors, has to be considered as material.",
+    "match_score": 0.9909638554216867
+  },
+  {
+    "question": "If the mower is usually tested while it's not being used by anyone, what changes when it has to be in motion for the test instead?",
+    "source_file": "assets/31984L0538.pdf",
+    "ground_truth_chunk": "The sound power level of lawnmowers shall, in principle, be measured when the lawnmower is\nstationary without its operator being present and the cutting device and the motor are operating at\nmaximum speed.",
+    "match_score": 0.9902439024390244
+  },
+  {
+    "question": "If someone wants to figure out how much aid they can get for olive-residue oil, what do they need to consider about the virgin olive oil that's already been counted for aid?",
+    "source_file": "assets/31981R3137.pdf",
+    "ground_truth_chunk": "The quantity of olive-residue oil eligible for aid shall be equal to 8 % of the quantity of virgin olive\noil produced from the olives from which the residue is obtained and in respect of which entitlement\nto the aid has been established in accordance with the preceding paragraphs.",
+    "match_score": 0.9928825622775801
+  },
+  {
+    "question": "If the fund helps cover a portion of the standard premium, how does that fit into the bigger picture of what the Community is doing for support?",
+    "source_file": "assets/31980R0458.pdf",
+    "ground_truth_chunk": "Whereas aid from the Fund in the form of reimbursement of 30 % of the standard premium (1)OJ\nNo C 232, 30.9.1978, p. 7. (2)OJ No C 6, 8.1.1979, p. 66.",
+    "match_score": 0.6599326599326599
+  },
+  {
+    "question": "If a vineyard stops growing grapes, how does that impact what types of wine can still be counted in their area’s production records?",
+    "source_file": "assets/31979R0357.pdf",
+    "ground_truth_chunk": "During the intermediate surveys the areas under vines which have been grubbed or are no longer cultivated shall be recorded for the areas normally used for the production of: quality wines psr, other wines: including wines compulsorily intended for the manufacture of certain potable spirits obtained from wine with a registered designation of origin.",
+    "match_score": 0.3890909090909091
+  },
+  {
+    "question": "So once the new accounting system kicks in, how does it handle expenses related to things that aren't just for transport?",
+    "source_file": "assets/31970R1108.pdf",
+    "ground_truth_chunk": "From 1 January 1971, there shall be introduced, in the manner provided for in this Regulation, a\nstandard and permanent accounting system for expenditure on infrastructure in respect of transport\nby rail, road and inland waterway.",
+    "match_score": 0.991304347826087
+  },
+  {
+    "question": "If something can’t dissolve in water, what’s the maximum amount that can still be included without running into trouble?",
+    "source_file": "assets/31962L2645.pdf",
+    "ground_truth_chunk": "Products insoluble in water : not more than 0 72 %",
+    "match_score": 0.4291845493562232
+  }
+]
